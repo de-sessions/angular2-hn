@@ -1,0 +1,73 @@
+@import "../../shared/scss/media";
+@import "../../shared/scss/theme_variables";
+
+.item-block {
+  p {
+    margin: 2px 0;
+
+    @media #{$mobile-only} {
+      margin-bottom: 5px;
+      margin-top: 0;
+   }
+  }
+
+  a {
+    cursor: pointer;
+    text-decoration: none;
+  }
+
+  .item-title {
+    font-size: 16px;
+    font-family: Verdana, Geneva, sans-serif;
+    margin-bottom: 5px;
+
+    a {
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  .item-meta {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+
+    a {
+      &:hover {
+        text-decoration: underline;
+      };
+    }
+
+    .separator {
+      margin: 0 5px;
+    }
+
+    .points {
+      color: #696969;
+    }
+
+    .user {
+      color: #3c963c;
+    }
+
+    .time {
+      color: #696969;
+    }
+
+    .comments {
+      color: #696969;
+    }
+
+    @media #{$mobile-only} {
+      font-size: 13px;
+    }
+  }
+
+  .domain {
+    color: #696969;
+    letter-spacing: 0.5px;
+    margin-left: 5px;
+    font-size: 12px;
+  }
+}

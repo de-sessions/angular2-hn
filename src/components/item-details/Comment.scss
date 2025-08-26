@@ -1,0 +1,85 @@
+@import "../../shared/scss/media";
+@import "../../shared/scss/theme_variables";
+
+.comment {
+  margin-bottom: 15px;
+  padding: 10px;
+  border-left: 2px solid #f0f0f0;
+
+  &.deleted {
+    opacity: 0.6;
+    font-style: italic;
+  }
+
+  .comment-meta {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+    color: #696969;
+
+    .user {
+      color: #3c963c;
+    }
+
+    .separator {
+      margin: 0 5px;
+    }
+
+    .time {
+      color: #696969;
+    }
+
+    .deleted-text {
+      color: #999;
+    }
+  }
+
+  .comment-content {
+    font-size: 14px;
+    line-height: 1.4;
+    margin-bottom: 10px;
+    word-wrap: break-word;
+
+    p {
+      margin: 8px 0;
+    }
+
+    a {
+      color: #3c963c;
+      text-decoration: none;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+
+    pre {
+      background: #f5f5f5;
+      padding: 10px;
+      border-radius: 3px;
+      overflow-x: auto;
+      font-size: 12px;
+    }
+
+    code {
+      background: #f5f5f5;
+      padding: 2px 4px;
+      border-radius: 2px;
+      font-size: 12px;
+    }
+  }
+
+  .comment-replies {
+    margin-top: 10px;
+  }
+
+  @media #{$mobile-only} {
+    padding: 8px;
+    margin-bottom: 10px;
+
+    .comment-content {
+      font-size: 13px;
+    }
+  }
+}

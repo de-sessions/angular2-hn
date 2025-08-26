@@ -1,0 +1,97 @@
+@import "../../shared/scss/media";
+@import "../../shared/scss/theme_variables";
+
+.user-profile {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 8px 40px;
+
+  @media #{$mobile-only} {
+    padding: 70px 15px 0 15px;
+  }
+}
+
+.user-header {
+  padding-bottom: 20px;
+  border-bottom: 1px solid #CECECB;
+  margin-bottom: 20px;
+
+  h1 {
+    font-size: 24px;
+    margin: 0 0 15px 0;
+    color: #333;
+  }
+
+  @media #{$mobile-only} {
+    h1 {
+      font-size: 20px;
+    }
+  }
+}
+
+.user-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+
+  @media #{$mobile-only} {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+.stat {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  .label {
+    font-weight: bold;
+    color: #666;
+    font-size: 14px;
+  }
+
+  .value {
+    color: #333;
+    font-size: 14px;
+  }
+}
+
+.user-about {
+  h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #333;
+  }
+
+  .about-content {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #333;
+
+    p {
+      margin: 10px 0;
+    }
+
+    a {
+      color: #3c963c;
+      text-decoration: none;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  @media #{$mobile-only} {
+    h3 {
+      font-size: 16px;
+    }
+
+    .about-content {
+      font-size: 13px;
+    }
+  }
+}
